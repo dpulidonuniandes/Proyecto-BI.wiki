@@ -1,4 +1,3 @@
-Welcome to the Proyecto-BI wiki!
 PDF:
 [Etapa 1 proyecto.pdf](https://github.com/dpulidonuniandes/Proyecto-BI/files/11134325/Etapa.1.proyecto.pdf)
 
